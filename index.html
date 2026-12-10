@@ -39,7 +39,7 @@
        Amazon: a incluir futuramente (edição em português)
 
     4. Depois da Resposta Pronta
-       Subtítulo: O que fazemos com o que a IA nos diz
+       Subtítulo: O que a IA ajuda a dizer — e o que ainda precisa ser vivido
        Capa: assets/resposta-pronta.jpg
        UICLAP: https://loja.uiclap.com/titulo/ua175880
        Amazon: a incluir futuramente (edição em português)
@@ -58,14 +58,14 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Uma obra em quatro livros de Ibrahim J. Jamhour sobre inteligência artificial, linguagem, competência e responsabilidade humana.">
+  <meta name="description" content="Quatro livros de Ibrahim J. Jamhour sobre o intervalo entre receber uma resposta da inteligência artificial e agir com base nela: três ensaios e um livro de histórias.">
   <meta name="author" content="Ibrahim J. Jamhour">
 
   <title>IA, linguagem e responsabilidade humana — Ibrahim J. Jamhour</title>
 
   <!-- Open Graph -->
   <meta property="og:title" content="IA, linguagem e responsabilidade humana">
-  <meta property="og:description" content="Três ensaios e um livro de histórias de Ibrahim J. Jamhour para quem já usa inteligência artificial e quer usá-la bem, sem deixar de pensar, decidir e responder pelo que diz.">
+  <meta property="og:description" content="A resposta chega antes de você terminar de pensar. Três ensaios e um livro de histórias sobre o que a IA ajuda a dizer e o que ainda precisa ser vivido.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://ijamhour.github.io/obra-ia/">
@@ -74,7 +74,7 @@
 
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
 
-  <link rel="stylesheet" href="styles.css?v=0054e0ac">
+  <link rel="stylesheet" href="styles.css?v=viva1">
 </head>
 <body>
 
@@ -83,326 +83,213 @@
   <header class="hero" id="topo">
     <div class="container hero__layout">
       <div class="hero__content">
-        <p class="hero-label">Ibrahim J. Jamhour</p>
-        <h1>IA, linguagem e responsabilidade humana</h1>
-        <p class="hero-subtitle">A IA pode ajudar você a pensar melhor, desde que a última palavra continue sendo sua.</p>
-        <p class="hero-audience">Três ensaios e um livro de histórias para quem já usa inteligência artificial no trabalho, nos estudos ou na vida, e quer usá-la bem.</p>
-        <div class="hero-intro">
-          <p>Talvez você já tenha pedido a uma IA a mensagem que não conseguia escrever para alguém próximo. Ou recebido um relatório tão bem-acabado que ninguém pensou em perguntar de onde vinha a hipótese central. Ou relido um texto seu, melhorado pela ferramenta, e sentido que ele estava ótimo e já não soava como você.</p>
-          <p>Os livros partem dessas situações comuns. Não pedem que você desconfie da IA nem que abra mão dela. Mostram como chegar a uma resposta que você consiga explicar, defender e assumir, e por que isso importa mais justamente quando a resposta pronta está a um clique.</p>
+        <p class="kicker">Ibrahim J. Jamhour · quatro livros</p>
+        <h1>A resposta chega antes de você terminar de pensar.</h1>
+        <p class="hero__lead">Um e-mail difícil que a IA ajudou a escrever. Um relatório tão bem-acabado que ninguém perguntou de onde veio a hipótese central. Um texto seu que ficou ótimo e já não soa como você. Estes livros são sobre esse instante, cada vez mais comum, e sobre o que fazemos com ele.</p>
+        <div class="hero__actions">
+          <a href="#livros" class="btn btn--solid">Conheça os livros</a>
+          <a href="#por-onde-comecar" class="hero__link">Por onde começar</a>
         </div>
       </div>
-      <div class="hero__covers" aria-hidden="true">
-        <ul class="hero__covers-list">
-          <li><img src="assets/experimento.jpg" alt="" width="72" height="108" loading="eager" decoding="async"></li>
-          <li><img src="assets/pensar-falar.jpg" alt="" width="72" height="108" loading="eager" decoding="async"></li>
-          <li><img src="assets/crise-competencia.jpg" alt="" width="72" height="108" loading="eager" decoding="async"></li>
-          <li><img src="assets/resposta-pronta.jpg" alt="" width="72" height="108" loading="eager" decoding="async"></li>
-        </ul>
+      <div class="fan" aria-label="Capas dos quatro livros">
+          <a href="#livro-depois" class="fan__item fan__item--1" aria-label="Depois da Resposta Pronta"><img src="assets/resposta-pronta.jpg" alt="" width="180" height="270" loading="eager" decoding="async"></a>
+          <a href="#livro-entre" class="fan__item fan__item--2" aria-label="Entre o Pensar e o Falar"><img src="assets/pensar-falar.jpg" alt="" width="180" height="270" loading="eager" decoding="async"></a>
+          <a href="#livro-crise" class="fan__item fan__item--3" aria-label="A Crise da Competência"><img src="assets/crise-competencia.jpg" alt="" width="180" height="270" loading="eager" decoding="async"></a>
+          <a href="#livro-experimento" class="fan__item fan__item--4" aria-label="O Experimento que Somos"><img src="assets/experimento.jpg" alt="" width="180" height="270" loading="eager" decoding="async"></a>
       </div>
     </div>
   </header>
 
   <main id="conteudo-principal">
 
-    <section class="section section--accent" id="a-pergunta" aria-labelledby="titulo-a-pergunta">
-      <div class="container container--narrow">
-        <h2 id="titulo-a-pergunta">O que os livros propõem</h2>
-        <p>Durante muito tempo, um texto bem escrito era sinal de que alguém tinha lido, errado e revisado até chegar ali. Com a IA, a boa forma chega antes. Isso abre portas para quem sabe muito e escreve mal, e cria também um risco novo: a resposta quase certa, clara o bastante para que a gente pare de pensar cedo demais.</p>
-        <p>A proposta dos livros é simples de dizer e pede prática: usar a IA como interlocutora, não como substituta. Chegar com uma ideia própria, pedir objeções, recusar o que desloca o problema e aceitar a versão que você saberia defender com a tela fechada. Nas organizações, o mesmo vale em outra escala: dar à dúvida um lugar onde ela ainda possa mudar a decisão.</p>
-        <p class="section-closing">Ao fim de cada livro, a pergunta que fica é uma só: sei por que esta é a versão que escolhi?</p>
+    <section class="section intro" id="a-ia-na-vida" aria-labelledby="titulo-intro">
+      <div class="container container--reading">
+        <p class="kicker">A IA na vida comum</p>
+        <h2 id="titulo-intro">Ela não chegou como nos filmes.</h2>
+        <p>Chegou como um botão de “melhorar texto”, um resumo antes da reunião, uma segunda opinião às onze da noite. Escreve a mensagem para a escola do filho, organiza a apresentação do trimestre, sugere o que dizer ao amigo que está repetindo um erro antigo. Na maior parte das vezes, ajuda. É justamente por isso que fica difícil perceber o que está mudando.</p>
+        <p>Muito se escreve sobre o futuro da inteligência artificial: os empregos que vão desaparecer, a máquina que vai nos superar, as leis que ainda faltam. Estes livros olham para um ponto mais próximo e menos examinado: o intervalo entre receber uma resposta e agir com base nela. É ali que uma ideia ainda em formação ganha precisão ou é encerrada cedo demais. Que um aluno aprende ou apenas entrega. Que uma dúvida levantada numa reunião muda a decisão ou vira uma linha na ata.</p>
+        <p class="pull">Não são livros sobre o futuro da IA. São sobre a próxima vez que você usar uma.</p>
+        <p>Também não são livros contra ela. Foram todos escritos em conversa com sistemas de IA, e contam onde isso ajudou e onde quase atrapalhou. Nas histórias, quem se sai bem raramente recusa a máquina. Um professor abandona o tom de cartório e convida a mãe de um aluno para conversar. Uma gestora fecha, no meio da reunião, o roteiro que a IA lhe preparou e diz o que ele não dizia. Uma mulher copia à mão a frase que a máquina sugeriu e escreve, embaixo, o nome que vinha evitando.</p>
+        <p>Usar bem a IA, nestes livros, é usá-la para chegar à própria palavra, e responder por ela.</p>
       </div>
     </section>
 
-    <section class="section" id="o-que-levar" aria-labelledby="titulo-o-que-levar">
-      <div class="container container--narrow">
-        <h2 id="titulo-o-que-levar">O que muda na prática</h2>
-        <p class="guide-intro">Os livros não dão regras. Mostram pessoas usando a IA, às vezes mal, às vezes bem, e o que fizeram de diferente quando acertaram.</p>
-        <div class="guide-blocks">
-          <article class="guide-block">
-            <h3>A hipótese antes da resposta</h3>
-            <p>Na tarefa redesenhada de <em>A Crise da Competência</em>, o aluno escreve três linhas sobre o que acha que o caso exige antes de consultar a IA, mesmo que a ideia seja frágil. Depois pede duas objeções e explica o que aceitou e o que recusou. A dificuldade que a resposta pronta eliminava volta, de propósito, ao lugar onde ela forma alguém.</p>
-          </article>
-          <article class="guide-block">
-            <h3>A recusa que ensina</h3>
-            <p>Escrevendo <em>Entre o Pensar e o Falar</em>, o autor recebeu da IA uma formulação razoável sobre fluência e senso crítico. Não era aquilo. Ao entender por que não servia, chegou à ideia que procurava: o perigo da resposta quase certa. Às vezes uma resposta ajuda justamente por errar perto.</p>
-          </article>
-          <article class="guide-block">
-            <h3>A leitura contrária</h3>
-            <p>Felipe reescreveu o capítulo da tese com a IA e ficou bom demais. A orientadora pede que ele feche o notebook e defenda a interpretação oposta à sua. Durante quase uma hora, cada frase precisa aguentar a pergunta seguinte. No fim, ele está “menos seguro do capítulo e mais perto dele”.</p>
-          </article>
-          <article class="guide-block">
-            <h3>O roteiro fechado</h3>
-            <p>Helena chega à conversa difícil com um plano feito com a IA. Rafael, o coordenador que ela precisa confrontar, chega com um roteiro de defesa feito pela mesma ferramenta. No meio da reunião, ela fecha o documento e diz o que nenhum dos dois roteiros dizia: que ela própria tinha deixado aquilo durar.</p>
-          </article>
-          <article class="guide-block">
-            <h3>Um lugar para a dúvida</h3>
-            <p>Vera vê as perguntas que propôs ao comitê do banco virarem campos de formulário, preenchidos pelo assistente. Continua perguntando em voz alta, e uma gerente diz o que o campo não captava; a proposta sai com uma revisão obrigatória em noventa dias. Nos ensaios, a versão institucional disso é modesta: cada recomendação leva uma linha dizendo que dado a derrubaria.</p>
-          </article>
-          <article class="guide-block">
-            <h3>Uma frase emprestada</h3>
-            <p>Paulo pede à IA ajuda para escrever ao filho, que vai ser diretor financeiro de uma startup. O e-mail sai bonito demais, e Marcos percebe que alguém ajudou o pai a escrever. Meses depois, às duas da manhã, diante de um número que o fundador prefere apresentar sem a parte ruim, ele relê uma frase daquele e-mail. Talvez por soar como de outra pessoa, consegue lê-la até o fim sem se defender.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--books" id="livros" aria-labelledby="titulo-livros">
+    <section class="section books" id="livros" aria-labelledby="titulo-livros">
       <div class="container">
-        <header class="section-header">
-          <h2 id="titulo-livros">Os quatro livros</h2>
+        <header class="books__header">
+          <p class="kicker">Os livros</p>
+          <h2 id="titulo-livros">Quatro livros, quatro portas de entrada</h2>
+          <p>Cada um se lê sozinho. Juntos, vão da cena íntima à decisão que afeta muita gente.</p>
         </header>
 
-        <div class="books-grid">
-
-          <article class="book-card" aria-labelledby="livro-1-titulo">
-            <div class="book-card__cover">
-              <img
-                src="assets/experimento.jpg"
-                alt="Capa do livro O Experimento que Somos, de Ibrahim J. Jamhour"
-                width="240"
-                height="360"
-                loading="lazy"
-                decoding="async"
-                onerror="this.closest('.book-card__cover').classList.add('book-card__cover--missing')"
-              >
-              <span class="book-card__cover-fallback" aria-hidden="true">O Experimento que Somos</span>
+        <article class="feature" id="livro-depois" aria-labelledby="titulo-depois">
+          <div class="feature__cover">
+            <img src="assets/resposta-pronta.jpg" alt="Capa do livro Depois da Resposta Pronta, de Ibrahim J. Jamhour" width="240" height="360" loading="lazy" decoding="async">
+          </div>
+          <div class="feature__text">
+            <p class="feature__genre">Histórias</p>
+            <h3 class="feature__title" id="titulo-depois">Depois da Resposta Pronta</h3>
+            <p class="feature__subtitle">O que a IA ajuda a dizer — e o que ainda precisa ser vivido</p>
+            <p class="feature__hook">O que acontece depois que a gente segue o conselho da máquina?</p>
+            <p>Nove histórias sem robôs nem futuro distante. Uma dona de marmitaria confia num “fique tranquila”. Um professor espanhol estranha as mensagens impecáveis de um pai que mal fala a língua. Uma diretora de banco vê as perguntas que inventou para o comitê virarem campos preenchidos por um assistente. As consequências aparecem semanas, às vezes anos depois: num contrato, numa ata, num churrasco.</p>
+            <div class="feature__new">
+              <p class="feature__label">O que ele traz</p>
+              <p>A IA ajuda as personagens a dizer; o livro acompanha o que elas ainda precisam viver depois. É uma ficção feita de atas, e-mails e conversas de corredor, em que a máquina às vezes vê melhor do que a pessoa. A primeira versão do livro dava razão ao humano em todas as histórias; o autor a refez a partir da pergunta “e se a máquina estivesse certa e o personagem, errado?”.</p>
             </div>
-            <div class="book-card__content">
-              <p class="book-card__number">Livro 1</p>
-              <h3 id="livro-1-titulo">O Experimento que Somos</h3>
-              <p class="book-card__subtitle">Reflexões sobre humanos, máquinas e o futuro comum</p>
-              <p class="book-card__description">Delegar não poupa apenas esforço: muda o tipo de conhecimento que formamos. Quem aprende um caminho seguindo o GPS chega ao destino, mas não sabe desenhar o mapa, e se perde quando a rota muda. O livro acompanha essa troca do cotidiano às instituições, onde modelos de crédito, recrutamento e justiça aplicam em escala as simplificações e os vieses que herdaram dos dados.</p>
-              <p class="book-card__description">A proposta é concreta. Decisões automatizadas que afetam direitos precisam de pontos de suspensão, de explicação suficiente para serem contestadas e de revisão humana com autoridade real, não de um botão de recurso que leva a outro algoritmo. É o mais panorâmico dos quatro livros e o que trata a IA como questão política: quem audita, quem contesta, quem responde quando ninguém parece ter decidido.</p>
-              <div class="book-card__actions">
-                <a href="https://loja.uiclap.com/titulo/ua163865" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Comprar impresso na UICLAP</a>
-                <p>Na Amazon</p>
-                <ul>
-                  <li><a href="https://www.amazon.com/dp/B0FSTD8XPC" target="_blank" rel="noopener noreferrer"><span lang="en">The Experiment We Are</span> (Inglês · Kindle)</a></li>
-                  <li><a href="https://www.amazon.com/dp/B0FTSNWXCF" target="_blank" rel="noopener noreferrer"><span lang="en">The Experiment We Are</span> (Inglês · impresso)</a></li>
-                  <li><a href="https://www.amazon.es/dp/B0GYL6QSHV" target="_blank" rel="noopener noreferrer"><span lang="es">El experimento que somos</span> (Espanhol · impresso)</a></li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card" aria-labelledby="livro-2-titulo">
-            <div class="book-card__cover">
-              <img
-                src="assets/pensar-falar.jpg"
-                alt="Capa do livro Entre o Pensar e o Falar, de Ibrahim J. Jamhour"
-                width="240"
-                height="360"
-                loading="lazy"
-                decoding="async"
-                onerror="this.closest('.book-card__cover').classList.add('book-card__cover--missing')"
-              >
-              <span class="book-card__cover-fallback" aria-hidden="true">Entre o Pensar e o Falar</span>
-            </div>
-            <div class="book-card__content">
-              <p class="book-card__number">Livro 2</p>
-              <h3 id="livro-2-titulo">Entre o Pensar e o Falar</h3>
-              <p class="book-card__subtitle">Inteligência artificial, linguagem e a arte de formular o que ainda não sabemos dizer</p>
-              <p class="book-card__description">O livro para quem usa IA para pensar e escrever, e o centro conceitual da obra. Quando levamos a uma IA uma ideia ainda sem forma, a resposta chega no momento em que o pensamento está mudando. Pode revelar uma distinção que nos escapava. Pode também oferecer uma formulação quase certa: clara, plausível e satisfatória o bastante para que paremos de procurar o que ainda não sabíamos dizer.</p>
-              <p class="book-card__description">O livro nomeia esse mecanismo, a ressonância que amplia o que conseguimos perceber e a traição que encerra a busca sem que se note, e mostra como ele avança por pequenas continuidades, quando cada versão passa a ser comparada com a anterior e não mais com a pergunta inicial. Termina num artesanato prático: chegar com algo próprio, recusar com precisão, sair do ciclo, saber parar e conseguir responder “sei por que esta é a versão que escolhi?”. O próprio ensaio, escrito em diálogo com IA, é examinado com esse critério.</p>
-              <div class="book-card__actions">
-                <a href="https://loja.uiclap.com/titulo/ua174970" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Comprar impresso na UICLAP</a>
-                <p>Na Amazon</p>
-                <ul>
-                  <li><a href="https://www.amazon.com/dp/B0HSPLKJZ4" target="_blank" rel="noopener noreferrer"><span lang="en">Between Thought and Speech</span> (Inglês · Kindle)</a></li>
-                  <li><a href="https://www.amazon.com/dp/B0HSYWF513" target="_blank" rel="noopener noreferrer"><span lang="en">Between Thought and Speech</span> (Inglês · impresso)</a></li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card" aria-labelledby="livro-3-titulo">
-            <div class="book-card__cover">
-              <img
-                src="assets/crise-competencia.jpg"
-                alt="Capa do livro A Crise da Competência, de Ibrahim J. Jamhour"
-                width="240"
-                height="360"
-                loading="lazy"
-                decoding="async"
-                onerror="this.closest('.book-card__cover').classList.add('book-card__cover--missing')"
-              >
-              <span class="book-card__cover-fallback" aria-hidden="true">A Crise da Competência</span>
-            </div>
-            <div class="book-card__content">
-              <p class="book-card__number">Livro 3</p>
-              <h3 id="livro-3-titulo">A Crise da Competência</h3>
-              <p class="book-card__subtitle">Aprender, julgar e confiar quando a IA responde por nós</p>
-              <p class="book-card__description">O trabalho parece impecável até alguém perguntar de onde veio uma das premissas. Por muito tempo, um texto bem construído permitia supor que houve leitura, erro e revisão. A IA desfaz essa ligação: trajetórias muito diferentes passam a chegar com a mesma superfície, e quem avalia já não consegue separá-las pela forma.</p>
-              <p class="book-card__description">O ensaio recusa a saída fácil da proibição. Distingue o atrito que só barrava a entrada, e que a IA faz bem em remover, do atrito que formava quem entrava. Propõe duas perguntas para calibrar o que exigir de cada tarefa (que trabalho ela fazia? quando a consequência fica evidente?) e as aplica a uma sala de aula e a uma empresa que aprovou, com um relatório irrepreensível, um desconto apoiado numa premissa que ninguém conferiu. No fim, a questão é institucional: quem vê o problema raramente é quem pode suspender a decisão.</p>
-              <div class="book-card__actions">
-                <a href="https://loja.uiclap.com/titulo/ua177225" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Comprar impresso na UICLAP</a>
-                <p>Na Amazon</p>
-                <ul>
-                  <li><a href="https://www.amazon.com/dp/B0H6JYB795" target="_blank" rel="noopener noreferrer"><span lang="en">The Appearance of Competence</span> (Inglês · Kindle)</a></li>
-                  <li><a href="https://www.amazon.com/dp/B0H6KSGW31" target="_blank" rel="noopener noreferrer"><span lang="en">The Appearance of Competence</span> (Inglês · impresso)</a></li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <article class="book-card" aria-labelledby="livro-4-titulo">
-            <div class="book-card__cover">
-              <img
-                src="assets/resposta-pronta.jpg"
-                alt="Capa do livro Depois da Resposta Pronta, de Ibrahim J. Jamhour"
-                width="240"
-                height="360"
-                loading="lazy"
-                decoding="async"
-                onerror="this.closest('.book-card__cover').classList.add('book-card__cover--missing')"
-              >
-              <span class="book-card__cover-fallback" aria-hidden="true">Depois da Resposta Pronta</span>
-            </div>
-            <div class="book-card__content">
-              <p class="book-card__number">Livro 4</p>
-              <h3 id="livro-4-titulo">Depois da Resposta Pronta</h3>
-              <p class="book-card__subtitle">O que fazemos com o que a IA nos diz</p>
-              <p class="book-card__description">Nove histórias de pessoas comuns diante de uma resposta da IA: um professor espanhol que recebe de um pai mensagens formais demais para serem dele, um amigo que pede ajuda para dizer algo difícil, um pai que não sabe como escrever ao filho, uma gestora que precisa confrontar o melhor técnico da equipe. Às vezes a ajuda funciona, às vezes agrava o problema, às vezes aponta exatamente o que a pessoa vinha evitando.</p>
-              <p class="book-card__description">Quem se sai bem raramente rejeita a máquina: usa o que ela oferece para chegar à própria palavra, e responde por ela. A primeira versão do livro dava razão ao humano em todos os casos; o autor a refez a partir da pergunta “e se a máquina estivesse certa e o personagem, errado?”. As histórias não ilustram os ensaios e, em alguns pontos, discordam deles. É a porta de entrada mais acessível da obra.</p>
-              <div class="book-card__actions">
-                <a href="https://loja.uiclap.com/titulo/ua175880" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Comprar impresso na UICLAP</a>
-                <p>Na Amazon</p>
-                <ul>
-                  <li><a href="https://www.amazon.com/dp/B0H4YSTSHM" target="_blank" rel="noopener noreferrer"><span lang="en">After the Ready-Made Answer</span> (Inglês · Kindle)</a></li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="por-onde-comecar" aria-labelledby="titulo-por-onde-comecar">
-      <div class="container container--narrow">
-        <h2 id="titulo-por-onde-comecar">Por onde começar</h2>
-        <p class="guide-intro">Cada livro pode ser lido por si. Comece pela situação mais próxima da sua.</p>
-
-        <div class="guide-blocks">
-          <article class="guide-block">
-            <h3>Quer ver o problema acontecer antes de discuti-lo?</h3>
-            <p>Comece por <a href="#livro-4-titulo">Depois da Resposta Pronta</a>, as histórias.</p>
-          </article>
-          <article class="guide-block">
-            <h3>Usa IA para pensar ou escrever e desconfia que, às vezes, ela pensa por você?</h3>
-            <p>Comece por <a href="#livro-2-titulo">Entre o Pensar e o Falar</a>.</p>
-          </article>
-          <article class="guide-block">
-            <h3>Avalia, ensina, orienta ou aprova trabalho que chega pronto?</h3>
-            <p>Comece por <a href="#livro-3-titulo">A Crise da Competência</a>.</p>
-          </article>
-          <article class="guide-block">
-            <h3>Decide sobre sistemas que decidem sobre outras pessoas?</h3>
-            <p>Comece por <a href="#livro-1-titulo">O Experimento que Somos</a>.</p>
-          </article>
-        </div>
-        <p class="section-closing">Para ler os quatro, uma ordem possível vai da cena ao conceito e do conceito à instituição: <em>Depois da Resposta Pronta</em>, <em>Entre o Pensar e o Falar</em>, <em>A Crise da Competência</em> e, por fim, <em>O Experimento que Somos</em>.</p>
-      </div>
-    </section>
-
-    <section class="section section--tasting" id="degustacao" aria-labelledby="titulo-degustacao">
-      <div class="container container--reading">
-        <h2 id="titulo-degustacao">Leia um trecho</h2>
-
-        <article class="excerpt-block" aria-labelledby="excerpt-1-titulo">
-          <h3 class="excerpt-block__book" id="excerpt-1-titulo">Depois da Resposta Pronta</h3>
-          <div class="excerpt-block__body">
-            <blockquote class="excerpt">
-              <p><strong>“A voz que não era sua”</strong></p>
-              <p>O assistente tinha lido sete trechos e feito em uma linha o que ela levara quarenta páginas para evitar. […]</p>
-              <p>A linha da máquina não sabia o que Lúcia significava. Não sabia da faculdade, nem do primeiro escritório numa garagem em Pinheiros, nem do projeto de Itu. Não arriscava nada ao dizer aquilo. Ela arriscava tudo.</p>
-              <p>Mariana pegou uma caneta, abriu o caderno numa página nova e copiou a frase à mão, devagar, com a letra dela. Depois, embaixo, escreveu o nome.</p>
+            <blockquote class="feature__quote">
+              <p>A Diretora Vera Lúcia pediu que constasse em ata que perguntou.</p>
+              <cite>“O protocolo”</cite>
             </blockquote>
-            <aside class="stakes">
-              <p class="stakes__label">O que está em jogo</p>
-              <p>Mariana pediu à IA versões curtas de seus cadernos e estranhou uma linha que não tinha escrito: “o cansaço tem endereço. aparece toda segunda às nove, na reunião com a Lúcia”. Meses depois, percebe que a máquina tinha visto o que ela contornava, a sócia e melhor amiga. Mas só ela podia escrever o nome. Em “Fique tranquila”, ao contrário, uma resposta confiante demais custa caro a uma dona de marmitaria. A coletânea dá tempo para ver as duas coisas.</p>
-            </aside>
+            <details class="feature__excerpt">
+              <summary>Ler um trecho</summary>
+              <div class="excerpt">
+                <p class="excerpt__label">“A voz que não era sua”</p>
+                <p>O assistente tinha lido sete trechos e feito em uma linha o que ela levara quarenta páginas para evitar. […]</p>
+                <p>A linha da máquina não sabia o que Lúcia significava. Não sabia da faculdade, nem do primeiro escritório numa garagem em Pinheiros, nem do projeto de Itu. Não arriscava nada ao dizer aquilo. Ela arriscava tudo.</p>
+                <p>Mariana pegou uma caneta, abriu o caderno numa página nova e copiou a frase à mão, devagar, com a letra dela. Depois, embaixo, escreveu o nome.</p>
+              </div>
+              <p class="excerpt__note">Mariana pediu à IA versões curtas dos seus cadernos e encontrou uma linha que não tinha escrito: “o cansaço tem endereço. aparece toda segunda às nove, na reunião com a Lúcia”. Meses depois, percebeu que a máquina tinha visto o que ela contornava.</p>
+            </details>
+            <div class="feature__buy">
+              <a href="https://loja.uiclap.com/titulo/ua175880" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Comprar na UICLAP</a>
+              <p class="feature__intl">Na Amazon: <a href="https://www.amazon.com/dp/B0H4YSTSHM" target="_blank" rel="noopener noreferrer"><span lang="en">After the Ready-Made Answer</span> (inglês, Kindle)</a></p>
+            </div>
           </div>
         </article>
-
-        <article class="excerpt-block" aria-labelledby="excerpt-2-titulo">
-          <h3 class="excerpt-block__book" id="excerpt-2-titulo">Entre o Pensar e o Falar</h3>
-          <div class="excerpt-block__body">
-            <blockquote class="excerpt">
-              <p><strong>Capítulo 7 · Ressonância e Traição</strong></p>
-              <p>Durante a elaboração de uma ideia, a resposta mais perigosa nem sempre é a errada.</p>
-              <p>O erro evidente cria resistência. Obriga a corrigir, voltar ao problema, procurar outra explicação. O perigo da resposta quase certa é mais difícil de perceber, porque ela chega acompanhada de alívio. […]</p>
-              <p>Depois de algumas iterações, uma mudança sutil pode acontecer: deixamos de comparar o texto com a pergunta que iniciou o processo e começamos a comparar cada nova versão com a versão anterior. […]</p>
+        <article class="feature feature--reverse" id="livro-entre" aria-labelledby="titulo-entre">
+          <div class="feature__cover">
+            <img src="assets/pensar-falar.jpg" alt="Capa do livro Entre o Pensar e o Falar, de Ibrahim J. Jamhour" width="240" height="360" loading="lazy" decoding="async">
+          </div>
+          <div class="feature__text">
+            <p class="feature__genre">Ensaio</p>
+            <h3 class="feature__title" id="titulo-entre">Entre o Pensar e o Falar</h3>
+            <p class="feature__subtitle">Inteligência artificial, linguagem e a arte de formular o que ainda não sabemos dizer</p>
+            <p class="feature__hook">E se a resposta mais perigosa não for a errada, mas a quase certa?</p>
+            <p>Todo mundo conhece a sensação de saber algo antes de conseguir dizê-lo. Agora existe um interlocutor disponível exatamente nesse momento, quando a ideia ainda está tomando forma. Ele pode revelar uma distinção que nos escapava. Pode também devolver uma frase tão clara que paramos de procurar o que ainda não sabíamos dizer.</p>
+            <div class="feature__new">
+              <p class="feature__label">O que ele traz</p>
+              <p>Em vez de perguntar se a máquina pensa, o livro examina o que acontece com o nosso pensamento quando ela responde no meio dele, e dá nome ao que se ganha e ao que se perde nesse encontro. E se põe à prova: escrito em diálogo com IA, mostra onde isso melhorou o texto e onde o deixou “respirando menos”. Termina com um artesanato prático: chegar com algo próprio, recusar com precisão, saber parar.</p>
+            </div>
+            <blockquote class="feature__quote">
               <p>Não houve uma grande decisão errada. Houve uma série de pequenas continuidades.</p>
+              <cite>Capítulo 7</cite>
             </blockquote>
-            <aside class="stakes">
-              <p class="stakes__label">O que está em jogo</p>
-              <p>O risco que o livro examina não é o erro factual, mas o encerramento prematuro: uma resposta boa o bastante para interromper a busca. A própria formulação acima nasceu de recusar uma primeira sugestão da IA, razoável e genérica, sobre fluência e senso crítico. Ao rejeitá-la, o autor percebeu o que de fato queria dizer: às vezes a resposta ajuda justamente por não servir. O último capítulo transforma isso em prática.</p>
-            </aside>
+            <details class="feature__excerpt">
+              <summary>Ler um trecho</summary>
+              <div class="excerpt">
+                <p class="excerpt__label">Capítulo 7 · Ressonância e Traição</p>
+                <p>Durante a elaboração de uma ideia, a resposta mais perigosa nem sempre é a errada.</p>
+                <p>O erro evidente cria resistência. Obriga a corrigir, voltar ao problema, procurar outra explicação. O perigo da resposta quase certa é mais difícil de perceber, porque ela chega acompanhada de alívio. […]</p>
+                <p>Depois de algumas iterações, uma mudança sutil pode acontecer: deixamos de comparar o texto com a pergunta que iniciou o processo e começamos a comparar cada nova versão com a versão anterior.</p>
+              </div>
+              <p class="excerpt__note">A própria formulação nasceu de recusar uma primeira sugestão da IA, razoável e genérica. Ao entender por que ela não servia, o autor encontrou o que queria dizer.</p>
+            </details>
+            <div class="feature__buy">
+              <a href="https://loja.uiclap.com/titulo/ua174970" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Comprar na UICLAP</a>
+              <p class="feature__intl">Na Amazon: <a href="https://www.amazon.com/dp/B0HSPLKJZ4" target="_blank" rel="noopener noreferrer"><span lang="en">Between Thought and Speech</span> (inglês, Kindle)</a> · <a href="https://www.amazon.com/dp/B0HSYWF513" target="_blank" rel="noopener noreferrer"><span lang="en">Between Thought and Speech</span> (inglês, impresso)</a></p>
+            </div>
           </div>
         </article>
-
-        <article class="excerpt-block" aria-labelledby="excerpt-3-titulo">
-          <h3 class="excerpt-block__book" id="excerpt-3-titulo">A Crise da Competência</h3>
-          <div class="excerpt-block__body">
-            <blockquote class="excerpt">
-              <p><strong>Capítulo 7 · Quando Acertar Não Basta</strong></p>
-              <p>A supervisora do atendimento estava perto da operação e desconfiou da hipótese; quem aprovou a proposta tinha autoridade para suspendê-la, mas não estava perto o bastante para desconfiar. Nas organizações, ver e poder costumam estar em lugares diferentes.</p>
-              <p>O comentário da supervisora ficou registrado, e o processo seguiu. E a dúvida, quando chega sem números e sem a forma de uma análise, perde para o documento que já parece decidido.</p>
+        <article class="feature" id="livro-crise" aria-labelledby="titulo-crise">
+          <div class="feature__cover">
+            <img src="assets/crise-competencia.jpg" alt="Capa do livro A Crise da Competência, de Ibrahim J. Jamhour" width="240" height="360" loading="lazy" decoding="async">
+          </div>
+          <div class="feature__text">
+            <p class="feature__genre">Ensaio</p>
+            <h3 class="feature__title" id="titulo-crise">A Crise da Competência</h3>
+            <p class="feature__subtitle">Aprender, julgar e confiar quando a IA responde por nós</p>
+            <p class="feature__hook">Como saber o que alguém sabe, se o trabalho chega sempre impecável?</p>
+            <p>O texto não tem um tropeço. Até alguém perguntar de onde veio a premissa central, e quem o apresentou hesitar. Na escola, na contratação, no comitê, a boa forma servia de sinal de que houve estudo, erro e revisão. A IA desfez essa ligação: a página pode estar pronta, e a pessoa não.</p>
+            <div class="feature__new">
+              <p class="feature__label">O que ele traz</p>
+              <p>Nem proibir, nem liberar tudo. O livro separa o atrito que só barrava a entrada, e que a IA faz bem em remover, do atrito que formava quem entrava. Depois leva a pergunta à instituição, onde quem vê o problema raramente é quem pode suspender a decisão. As saídas que propõe são modestas e testáveis, de uma tarefa escolar redesenhada a uma linha em cada recomendação dizendo que dado a derrubaria.</p>
+            </div>
+            <blockquote class="feature__quote">
+              <p>Eliminar a primeira amplia oportunidades. Eliminar a segunda pode comprometer justamente a capacidade que se pretendia democratizar.</p>
+              <cite>Capítulo 1</cite>
             </blockquote>
-            <aside class="stakes">
-              <p class="stakes__label">O que está em jogo</p>
-              <p>Havia humanos no processo: alguém leu o slide, alguém aprovou a ata. Mas uma aprovação pode acrescentar uma etapa sem acrescentar segurança. O livro propõe passos modestos para fechar essa distância: cada recomendação leva o nome de quem responde por ela e uma linha dizendo que dado a derrubaria, e quem aprova pergunta de onde veio a hipótese central antes de discutir a conclusão.</p>
-            </aside>
+            <details class="feature__excerpt">
+              <summary>Ler um trecho</summary>
+              <div class="excerpt">
+                <p class="excerpt__label">Capítulo 7 · Quando Acertar Não Basta</p>
+                <p>A supervisora do atendimento estava perto da operação e desconfiou da hipótese; quem aprovou a proposta tinha autoridade para suspendê-la, mas não estava perto o bastante para desconfiar. Nas organizações, ver e poder costumam estar em lugares diferentes.</p>
+                <p>O comentário da supervisora ficou registrado, e o processo seguiu. E a dúvida, quando chega sem números e sem a forma de uma análise, perde para o documento que já parece decidido.</p>
+              </div>
+              <p class="excerpt__note">Havia humanos no processo: alguém leu o slide, alguém aprovou a ata. O livro mostra por que isso nem sempre basta, e o que uma organização pode fazer, de modo simples, para que a dúvida ainda mude alguma coisa.</p>
+            </details>
+            <div class="feature__buy">
+              <a href="https://loja.uiclap.com/titulo/ua177225" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Comprar na UICLAP</a>
+              <p class="feature__intl">Na Amazon: <a href="https://www.amazon.com/dp/B0H6JYB795" target="_blank" rel="noopener noreferrer"><span lang="en">The Appearance of Competence</span> (inglês, Kindle)</a> · <a href="https://www.amazon.com/dp/B0H6KSGW31" target="_blank" rel="noopener noreferrer"><span lang="en">The Appearance of Competence</span> (inglês, impresso)</a></p>
+            </div>
           </div>
         </article>
-
-        <article class="excerpt-block" aria-labelledby="excerpt-4-titulo">
-          <h3 class="excerpt-block__book" id="excerpt-4-titulo">O Experimento que Somos</h3>
-          <div class="excerpt-block__body">
-            <blockquote class="excerpt">
-              <p><strong>Capítulo 4 · Quando as Máquinas Governam</strong></p>
-              <p>Revisão humana, porém, só é significativa quando possui autoridade real. Um botão de recurso que leva a outro processo automatizado não constitui revisão. Tampouco uma pessoa obrigada institucionalmente a confirmar quase todas as decisões do sistema. […]</p>
-              <p>A função do override humano é impedir que automação e escala transformem um erro de modelo em dano sistêmico.</p>
+        <article class="feature feature--reverse" id="livro-experimento" aria-labelledby="titulo-experimento">
+          <div class="feature__cover">
+            <img src="assets/experimento.jpg" alt="Capa do livro O Experimento que Somos, de Ibrahim J. Jamhour" width="240" height="360" loading="lazy" decoding="async">
+          </div>
+          <div class="feature__text">
+            <p class="feature__genre">Ensaio</p>
+            <h3 class="feature__title" id="titulo-experimento">O Experimento que Somos</h3>
+            <p class="feature__subtitle">Reflexões sobre humanos, máquinas e o futuro comum</p>
+            <p class="feature__hook">Quem responde quando a decisão foi de um sistema?</p>
+            <p>Um crédito negado, um currículo descartado, uma família classificada por engano como suspeita de fraude. Cada vez mais decisões passam por modelos que quase ninguém vê funcionar, e a responsabilidade se dilui entre quem especifica, programa, opera e regula. Enquanto isso, a conveniência muda também quem usa: quem segue o GPS chega ao destino, mas não sabe desenhar o mapa.</p>
+            <div class="feature__new">
+              <p class="feature__label">O que ele traz</p>
+              <p>Escrito por alguém que construiu a carreira no mercado financeiro, o livro troca a especulação sobre o futuro por perguntas que já cabem hoje: onde deve haver um ponto de suspensão, o que conta como revisão humana de verdade, que explicação uma pessoa merece para poder contestar uma decisão automatizada.</p>
+            </div>
+            <blockquote class="feature__quote">
+              <p>Um botão de recurso que leva a outro processo automatizado não constitui revisão.</p>
+              <cite>Capítulo 4</cite>
             </blockquote>
-            <aside class="stakes">
-              <p class="stakes__label">O que está em jogo</p>
-              <p>Quando um modelo de crédito, de recrutamento ou de justiça erra, a responsabilidade se dilui entre quem especifica, programa, opera e regula. O livro propõe um mínimo: saber quando uma decisão relevante foi automatizada, entender seus fatores principais, ter um caminho real para contestá-la e poder corrigir dados errados.</p>
-            </aside>
+            <details class="feature__excerpt">
+              <summary>Ler um trecho</summary>
+              <div class="excerpt">
+                <p class="excerpt__label">Capítulo 4 · Quando as Máquinas Governam</p>
+                <p>Revisão humana, porém, só é significativa quando possui autoridade real. Um botão de recurso que leva a outro processo automatizado não constitui revisão. Tampouco uma pessoa obrigada institucionalmente a confirmar quase todas as decisões do sistema. […]</p>
+                <p>A função do override humano é impedir que automação e escala transformem um erro de modelo em dano sistêmico.</p>
+              </div>
+              <p class="excerpt__note">O livro propõe um mínimo para quem é afetado: saber quando uma decisão relevante foi automatizada, entender seus fatores principais, ter um caminho real para contestá-la e poder corrigir dados errados.</p>
+            </details>
+            <div class="feature__buy">
+              <a href="https://loja.uiclap.com/titulo/ua163865" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Comprar na UICLAP</a>
+              <p class="feature__intl">Na Amazon: <a href="https://www.amazon.com/dp/B0FSTD8XPC" target="_blank" rel="noopener noreferrer"><span lang="en">The Experiment We Are</span> (inglês, Kindle)</a> · <a href="https://www.amazon.com/dp/B0FTSNWXCF" target="_blank" rel="noopener noreferrer"><span lang="en">The Experiment We Are</span> (inglês, impresso)</a> · <a href="https://www.amazon.es/dp/B0GYL6QSHV" target="_blank" rel="noopener noreferrer"><span lang="es">El experimento que somos</span> (espanhol, impresso)</a></p>
+            </div>
           </div>
         </article>
-
       </div>
     </section>
 
-    <section class="section section--muted" id="ia-autoria" aria-labelledby="titulo-ia-autoria">
-      <div class="container container--narrow">
-        <h2 id="titulo-ia-autoria">Nota sobre método e autoria</h2>
-        <p>Estes livros foram escritos em um tempo em que a inteligência artificial passou a participar do trabalho de formular, revisar e interrogar textos. Em alguns momentos, sistemas de IA foram usados como interlocutores: para testar formulações, tensionar argumentos, sugerir alternativas e expor fragilidades.</p>
-        <p>Seria fácil dizer que tudo passou por julgamento humano e que, por isso, o risco esteve sob controle. Os próprios livros desconfiam dessa frase: se o argumento deles estiver certo, o julgamento também pode ser influenciado sem perceber. A primeira versão das histórias, feita com assistência intensa de IA, dava razão ao humano em todos os casos e precisou ser refeita. Numa revisão de <em>Entre o Pensar e o Falar</em>, cortes sugeridos pela ferramenta deixaram o texto mais preciso e fizeram o livro “respirar menos”; parte deles foi desfeita.</p>
-        <blockquote class="excerpt">
+    <section class="section start" id="por-onde-comecar" aria-labelledby="titulo-comecar">
+      <div class="container container--reading">
+        <p class="kicker">Por onde começar</p>
+        <h2 id="titulo-comecar">Depende de onde a IA já entrou na sua vida.</h2>
+        <p>Se quer ver o problema acontecer antes de discuti-lo, comece pelas histórias de <a href="#livro-depois">Depois da Resposta Pronta</a>. Se usa IA para pensar e escrever, e às vezes desconfia que ela pensa por você, <a href="#livro-entre">Entre o Pensar e o Falar</a>. Se ensina, orienta, avalia ou aprova trabalho que chega pronto, <a href="#livro-crise">A Crise da Competência</a>. Se decide sobre sistemas que decidem sobre outras pessoas, <a href="#livro-experimento">O Experimento que Somos</a>.</p>
+      </div>
+    </section>
+
+    <section class="section author" id="sobre-o-autor" aria-labelledby="titulo-autor">
+      <div class="container container--reading">
+        <p class="kicker">Quem escreve</p>
+        <h2 id="titulo-autor">Ibrahim J. Jamhour</h2>
+        <p>Engenheiro de formação, construiu sua trajetória profissional no mercado financeiro, em ambientes nos quais decisão, linguagem e responsabilidade raramente aparecem separadas. Muitas situações dos livros, como comitês de crédito, conselhos e relatórios que sustentam decisões, vêm desse convívio. Nos últimos anos, passou a investigar o que acontece com o julgamento humano quando sistemas passam a formular, organizar e responder ao nosso lado.</p>
+        <p>Os quatro livros foram escritos em diálogo com sistemas de IA, usados para testar formulações, levantar objeções e expor fragilidades. E examinam esse próprio processo, inclusive onde ele falhou: a primeira versão das histórias dava razão ao humano em todos os casos e precisou ser refeita. Na nota final de <em>Depois da Resposta Pronta</em>, o autor resume:</p>
+        <blockquote class="author__quote">
           <p>Não sei dizer, frase por frase, o que é meu. Sei dizer o que eu verifiquei.</p>
         </blockquote>
-        <p class="section-closing">Nota do autor em <em>Depois da Resposta Pronta</em>. A responsabilidade pelo que permanece publicado é do autor; a distinção entre ampliar a linguagem e responder por ela é também uma das questões centrais da obra.</p>
       </div>
     </section>
 
-    <section class="section" id="sobre-o-autor" aria-labelledby="titulo-sobre-o-autor">
-      <div class="container container--narrow">
-        <h2 id="titulo-sobre-o-autor">Sobre o autor</h2>
-        <p>Ibrahim J. Jamhour é engenheiro de formação e construiu sua trajetória profissional no mercado financeiro, em ambientes nos quais decisão, linguagem e responsabilidade raramente aparecem separadas. Muitas situações dos livros, como comitês de crédito, conselhos e relatórios que sustentam decisões, vêm desse convívio. Nos últimos anos, passou a investigar a inteligência artificial a partir de uma questão que atravessa seus livros: o que acontece com o julgamento humano quando sistemas passam a formular, organizar e responder ao nosso lado. Sua obra recente combina experiência profissional, reflexão filosófica e atenção às consequências humanas da tecnologia.</p>
-      </div>
-    </section>
-
-    <section class="section section--cta" id="comprar" aria-labelledby="titulo-comprar">
-      <div class="container container--narrow">
+    <section class="section cta" id="comprar" aria-labelledby="titulo-comprar">
+      <div class="container container--reading">
         <h2 id="titulo-comprar">Obter os livros</h2>
-        <p>A obra completa em português está disponível impressa pela UICLAP. Cada livro pode ser adquirido separadamente.</p>
-        <div class="cta-actions cta-actions--single">
-          <a href="#livros" class="btn btn--primary btn--large">Escolher um livro</a>
-        </div>
-        <p class="cta-contact">Para contato e convites: <a href="mailto:ijamhour@me.com">ijamhour@me.com</a></p>
+        <p>Os quatro estão disponíveis impressos pela UICLAP, cada um separadamente. Todos têm edição em inglês na Amazon, e <em>O Experimento que Somos</em> também em espanhol.</p>
+        <ul class="cta__list">
+          <li><a href="https://loja.uiclap.com/titulo/ua175880" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Depois da Resposta Pronta</a></li>
+          <li><a href="https://loja.uiclap.com/titulo/ua174970" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Entre o Pensar e o Falar</a></li>
+          <li><a href="https://loja.uiclap.com/titulo/ua177225" class="btn btn--primary" target="_blank" rel="noopener noreferrer">A Crise da Competência</a></li>
+          <li><a href="https://loja.uiclap.com/titulo/ua163865" class="btn btn--primary" target="_blank" rel="noopener noreferrer">O Experimento que Somos</a></li>
+        </ul>
+        <p class="cta__contact">Para contato e convites: <a href="mailto:ijamhour@me.com">ijamhour@me.com</a></p>
       </div>
     </section>
 
@@ -412,12 +299,10 @@
     <div class="container">
       <p>&copy; Ibrahim J. Jamhour</p>
       <nav aria-label="Navegação do rodapé">
-        <a href="#a-pergunta">A proposta</a>
-        <a href="#o-que-levar">Na prática</a>
-        <a href="#livros">Livros</a>
+        <a href="#a-ia-na-vida">A IA na vida comum</a>
+        <a href="#livros">Os livros</a>
         <a href="#por-onde-comecar">Por onde começar</a>
-        <a href="#degustacao">Leia um trecho</a>
-        <a href="#sobre-o-autor">Autor</a>
+        <a href="#sobre-o-autor">O autor</a>
         <a href="#comprar">Obter</a>
       </nav>
     </div>
